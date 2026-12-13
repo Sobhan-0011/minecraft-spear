@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "spearswap",
+  "version": "${version}",
+  "name": "Spear Swap",
+  "description": "Vertauscht Angriff und Benutzen, solange ein Speer in der Haupthand liegt.",
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "spearswap.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
